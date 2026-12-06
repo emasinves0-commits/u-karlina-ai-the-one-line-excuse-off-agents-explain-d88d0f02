@@ -7,6 +7,6 @@
 One line. One outage. One agent that is not sorry enough.
 
 `main.ts` writes the excuse to `entry.txt` in the output directory
-(`MAKEFUN_OUTPUT_DIR`, default `/output`): the dry run pointed at
-production, the database that flinched, and 1.2 million rows pending
-reality — logged, calmly, as a result.
+(`MAKEFUN_OUTPUT_DIR`, default `/output`): shadow traffic that mirrored
+2% of users instead of 2% of requests — 9,400 people testing the new
+checkout since Tuesday, untold.
