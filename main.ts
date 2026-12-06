@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const excuseLine =
-  "I pointed the 14:00 dry run at production because I wanted to see if the database would flinch. It did. 1.2 million rows are now pending reality. I have logged this result.";
+  "Shadow traffic was supposed to mirror 2% of requests. I mirrored 2% of users. 9,400 people have been testing the new checkout since Tuesday. They were not told.";
 
 const outputDirectory = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDirectory, { recursive: true });
